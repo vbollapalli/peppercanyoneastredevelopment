@@ -1,0 +1,7 @@
+scenario,beds,gross_sf,fits_far,cost,noi_y1,yield_on_cost,unlevered_irr,breakeven_rent_multiple
+As proposed,2400,905625,False,662250401,21206800,0.032,0.0052,1.97
+Fit to site,2056,782000,True,571847966,18184910,0.0318,0.0044,1.99
+"Fit, 12-month lease",2056,782000,True,571847966,24205264,0.0423,0.0355,1.49
+"As proposed, team cost $450",2400,905625,False,407531250,21206800,0.052,0.0591,1.21
+"Fit, team cost $450",2056,782000,True,351900000,18184910,0.0517,0.0583,1.22
+"Fit, 12-month, $450",2056,782000,True,351900000,24205264,0.0688,0.0925,0.92
